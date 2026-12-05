@@ -5,15 +5,11 @@
 
 #include <cmath>
 
-#include <util_powerinline.hxx>
+#include <cformx.hxx>
 
 namespace SingleBH {
 using namespace Loop;
-using namespace UtilForge;
-
-CCTK_DEVICE CCTK_HOST constexpr CCTK_REAL Sqrt(CCTK_REAL x) {
-  return std::sqrt(x);
-}
+using namespace CFormX;
 
 extern "C" void Schwarzschild_InitialData(CCTK_ARGUMENTS) {
   DECLARE_CCTK_ARGUMENTSX_Schwarzschild_InitialData;
